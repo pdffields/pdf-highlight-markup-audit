@@ -4,7 +4,7 @@
  * Zero-dependency Node.js CLI to inventory ISO 32000-1 PDF text markup annotations
  * (/Highlight, /Underline, /StrikeOut, /Squiggly), RGB/CMYK highlight colors (/C),
  * author metadata (/T), and popup comments (/Contents) before cleanup or sharing.
- * MIT License - PDFFields (https://www.pdffields.com/annotate-pdf)
+ * MIT License - PDFFields (https://www.pdffields.com/remove-highlights-from-pdf)
  */
 import fs from "node:fs";
 

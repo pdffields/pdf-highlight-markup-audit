@@ -25,6 +25,7 @@ node --test test.mjs
 
 Need to inspect, annotate, or permanently flatten PDF markups locally in browser RAM with zero server uploads?
 
+- Remove highlights and text markups from PDF locally (by color, author, or row): https://www.pdffields.com/remove-highlights-from-pdf
 - Annotate PDF documents locally: https://www.pdffields.com/annotate-pdf
 - Flatten PDF annotations and form fields locally: https://www.pdffields.com/flatten-pdf
 
