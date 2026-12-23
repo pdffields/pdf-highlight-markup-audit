@@ -1,0 +1,24 @@
+{
+  "name": "pdf-highlight-markup-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to inventory ISO 32000-1 PDF text markup annotations (/Highlight, /Underline, /StrikeOut, /Squiggly), colors, and reviewer author metadata.",
+  "type": "module",
+  "bin": {
+    "pdf-highlight-markup-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "highlight",
+    "annotations",
+    "markup",
+    "iso-32000",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/annotate-pdf"
+}
